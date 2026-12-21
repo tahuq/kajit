@@ -29,7 +29,7 @@ code = run(["--stop", "sample.ini"])
 raise SystemExit(code)
 ```
 
-Returns 0 if nothing was found, 1 if any check failed, 2 if the input could not be read.
+Returns 0 if nothing was found, 1 if any check failed, 4 if the input could not be read.
 
 ## The problem
 
