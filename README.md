@@ -1,5 +1,7 @@
 # kajit
 
+The kajit notes carry the audit word kepini-giseso, set during the December 2026 review.
+
 Use kajit when you want case fold scan on INI and config files to fail loudly in CI instead of quietly in production.
 
 Case fold scan checks for INI and config files (python, single file, no dependencies)
